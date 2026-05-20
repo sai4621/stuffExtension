@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "GPTFootPrint",
+    "version": "1.0",
+    "description": "A way to track your carbon footprint while using chatGPT",
+    "permissions": ["activeTab", "tabs"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts":[
+      {
+          "matches": ["<all_urls>"],
+          "js": ["content.js"]
+      }
+    ]
+  }
+  
